@@ -1,0 +1,34 @@
+/* Contact Page */
+.contactPage { max-width: 1400px; margin: auto; }
+.contactBanner { background: linear-gradient(120deg, #064e3b, #047857); padding: 50px 20px; border-radius: 12px; text-align: center; }
+.contactBanner h1 { color: white; font-size: 42px; }
+.contactBanner p { color: #d1fae5; font-size: 18px; }
+
+/* Contact Layout */
+.contactContainer { display: flex; align-items: flex-start; gap: 30px; margin-top: 30px; }
+.contactInformation { flex: 1; background-color: #064e3b; padding: 35px; border-radius: 12px; }
+.contactInformation h2 { color: white; font-size: 28px; font-weight: bold; margin-bottom: 15px; }
+.contactInformation p { color: #d1fae5; font-size: 15px; line-height: 1.8; }
+.informationItem { border-top: 1px solid #047857; padding-top: 20px; margin-top: 25px; }
+.informationItem h3 { color: white; font-size: 19px; font-weight: bold; margin-bottom: 8px; }
+
+/* Contact Form */
+.contactFormContainer { flex: 2; min-width: 0; background-color: white; padding: 35px; border-radius: 12px; border: 1px solid #e5e7eb; }
+.contactFormContainer h2 { color: #064e3b; font-size: 28px; font-weight: bold; margin-bottom: 25px; }
+.contactForm { display: flex; flex-direction: column; gap: 20px; }
+.formGroup { display: flex; flex-direction: column; gap: 8px; }
+.formGroup label { font-size: 15px; font-weight: bold; color: #064e3b; }
+.formGroup input { width: 100%; background-color: #f9fafb; border: 1px solid #d1d5db; border-radius: 6px; padding: 14px 15px; font-size: 15px; outline-color: #047857; }
+.submitButton { background-color: #047857; color: white; padding: 15px; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; }
+.submitButton:hover { background-color: #064e3b; }
+
+/* Responsive Contact Page */
+@media (max-width: 800px) {
+    .contactContainer { flex-direction: column; }
+    .contactInformation, .contactFormContainer { width: 100%; }
+}
+@media (max-width: 600px) {
+    .contactBanner h1 { font-size: 32px; }
+    .contactInformation, .contactFormContainer { padding: 20px; }
+    .contactInformation h2, .contactFormContainer h2 { font-size: 24px; }
+}
