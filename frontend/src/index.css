@@ -1,0 +1,619 @@
+@import "tailwindcss";
+
+
+/* Global Styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+    color: #111827;
+}
+
+
+/* Main Layout */
+
+.website {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+
+.main-content h1 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #064e3b;
+    margin-bottom: 15px;
+}
+
+.main-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+
+/* Navbar */
+
+.navbar {
+    background-color: #047857;
+    color: white;
+    padding: 16px;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+}
+
+.nav-link:hover {
+    color: #d1fae5;
+}
+
+
+/* Common Buttons */
+
+.primary-button {
+    display: inline-block;
+    background-color: #047857;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.primary-button:hover {
+    background-color: #064e3b;
+}
+
+
+/* Section Headings */
+
+.section-heading {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    color: #064e3b;
+    margin-bottom: 25px;
+}
+
+
+/* Homepage */
+
+.home-page {
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+/* Promotional Banner */
+
+.hero-section {
+    background: linear-gradient(120deg, #064e3b, #047857);
+    padding: 50px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-label {
+    color: #a7f3d0;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 50px;
+    line-height: 1.2;
+    margin-top: 20px;
+}
+
+.hero-content p {
+    color: #d1fae5;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    width: 40%;
+    max-width: 350px;
+    border-radius: 15px;
+    object-fit: contain;
+    background-color: white;
+}
+
+.shop-button {
+    display: inline-block;
+    background-color: white;
+    color: #064e3b;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.shop-button:hover {
+    background-color: #d1fae5;
+}
+
+
+/* Product Categories */
+
+.categories-section {
+    margin-top: 50px;
+}
+
+.category-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 2%;
+}
+
+.category-card {
+    width: 23.5%;
+    background-color: white;
+    padding: 35px 15px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    text-align: center;
+    color: #064e3b;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.category-card:hover {
+    background-color: #d1fae5;
+    border-color: #047857;
+}
+
+
+/* Featured Products */
+
+.featured-section {
+    margin-top: 50px;
+}
+
+.view-products {
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+/* Product Cards */
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 2%;
+}
+
+.product-card {
+    width: 23.5%;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: white;
+    padding: 15px;
+}
+
+.product-details {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.product-category {
+    color: #047857;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.product-name {
+    font-size: 19px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.product-details .product-description {
+    font-size: 14px;
+    color: #6b7280;
+    flex: 1;
+}
+
+.product-price {
+    color: #047857;
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* About Us Page */
+
+.about-page {
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+/* About Banner */
+
+.about-banner {
+    background: linear-gradient(120deg, #064e3b, #047857);
+    padding: 50px 20px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.about-banner h1 {
+    color: white;
+    font-size: 42px;
+}
+
+.about-banner p {
+    color: #d1fae5;
+    font-size: 18px;
+}
+
+
+/* Store Introduction */
+
+.about-introduction {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: white;
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+
+.about-description {
+    flex: 1;
+}
+
+.about-description h2 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #064e3b;
+    margin-bottom: 20px;
+}
+
+.about-description p {
+    margin-bottom: 15px;
+}
+
+.about-description .primary-button {
+    margin-top: 10px;
+}
+
+.about-image {
+    width: 40%;
+    max-width: 350px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+
+/* Mission Section */
+
+.mission-section {
+    background-color: #d1fae5;
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.mission-section h2 {
+    color: #064e3b;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+/* Objectives Section */
+
+.objectives-section {
+    margin-top: 40px;
+}
+
+.objectives-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 2%;
+}
+
+.objective-card {
+    width: 23.5%;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 4px solid #047857;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.objective-card h3 {
+    color: #064e3b;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.objective-card p {
+    font-size: 15px;
+}
+
+
+/* Shop Page */
+
+.shop-page {
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+/* Shop Banner */
+
+.shop-banner {
+    background: linear-gradient(120deg, #064e3b, #047857);
+    padding: 40px 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.shop-banner h1 {
+    color: white;
+    font-size: 40px;
+}
+
+.shop-banner p {
+    color: #d1fae5;
+}
+
+
+/* Shop Filters */
+
+.shop-filters {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.product-search {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    outline-color: #047857;
+}
+
+.category-select {
+    padding: 12px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: white;
+    cursor: pointer;
+    outline-color: #047857;
+}
+
+.reset-button {
+    background-color: #d1fae5;
+    color: #064e3b;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.reset-button:hover {
+    background-color: #a7f3d0;
+}
+
+
+/* Product Results */
+
+.shop-page .product-count {
+    margin: 20px 0;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.no-products {
+    background-color: white;
+    padding: 50px 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.no-products h2 {
+    font-size: 25px;
+    font-weight: bold;
+    color: #064e3b;
+    margin-bottom: 10px;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #064e3b;
+    color: white;
+    padding: 40px 40px 15px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-section h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    color: #d1fae5;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-section a {
+    display: block;
+    color: #d1fae5;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footer-section a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid #047857;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+
+/* Tablet Responsive Design */
+
+@media (max-width: 1000px) {
+
+    .product-card,
+    .category-card,
+    .objective-card {
+        width: 49%;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+}
+
+
+/* Shop Responsive Design */
+
+@media (max-width: 700px) {
+
+    .shop-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .product-search,
+    .category-select,
+    .reset-button {
+        width: 100%;
+    }
+
+    .shop-banner h1 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero-section {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .product-card {
+        width: 100%;
+    }
+
+    .category-card {
+        font-size: 15px;
+        padding: 20px 10px;
+    }
+
+    .about-introduction {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-banner h1 {
+        font-size: 32px;
+    }
+
+    .objective-card {
+        width: 100%;
+    }
+
+    .mission-section {
+        padding: 25px;
+    }
+
+    .footer {
+        padding: 25px 20px 15px;
+    }
+
+}

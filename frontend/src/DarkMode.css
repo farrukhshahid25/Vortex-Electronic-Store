@@ -1,0 +1,332 @@
+/* Light Mode Text */
+
+.website {
+    color: #000000;
+}
+
+.website .main-content p,
+.website .product-details .product-description,
+.website .shop-page .product-count,
+.website .summary-row,
+.website .theme-details-row,
+.website .cart-product-details h3,
+.website .theme-details-row strong {
+    color: #000000;
+}
+
+.website input,
+.website select {
+    color: #000000;
+}
+
+.website input::placeholder {
+    color: #000000;
+    opacity: 1;
+}
+
+/* Text on Green Backgrounds */
+
+.website .hero-content h1,
+.website .about-banner h1,
+.website .shop-banner h1,
+.website .theme-banner h1,
+.website .hero-content p,
+.website .about-banner p,
+.website .shop-banner p,
+.website .theme-banner p,
+.website .theme-info p {
+    color: #ffffff;
+}
+
+/* Light Mode API Messages */
+
+.website .main-content .api-error,
+.website .main-content .api-error p {
+    color: #991b1b;
+}
+
+.website .main-content .api-success,
+.website .main-content .api-success p {
+    color: #064e3b;
+}
+
+.website .main-content .api-notice {
+    color: #000000;
+}
+
+/* Theme Toggle */
+
+.nav-links {
+    align-items: center;
+}
+
+.theme-toggle {
+    background-color: #ffffff;
+    color: #064e3b;
+    border: 1px solid #a7f3d0;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    background-color: #d1fae5;
+}
+
+/* Jet Black Dark Mode Layout */
+
+.website.dark-mode {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.dark-mode .main-content {
+    background-color: #000000;
+}
+
+.dark-mode header,
+.dark-mode footer,
+.dark-mode .footer {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.dark-mode .navbar {
+    background-color: #101010;
+    border-top: 1px solid #262626;
+    border-bottom: 1px solid #262626;
+}
+
+.dark-mode .nav-link {
+    color: #ffffff;
+}
+
+.dark-mode .theme-toggle {
+    background-color: #171717;
+    color: #ffffff;
+    border-color: #404040;
+}
+
+.dark-mode .theme-toggle:hover {
+    background-color: #262626;
+}
+
+/* Dark Mode Text */
+
+.website.dark-mode .main-content p,
+.website.dark-mode .product-details .product-description,
+.website.dark-mode .shop-page .product-count,
+.website.dark-mode .summary-row,
+.website.dark-mode .theme-details-row,
+.website.dark-mode .theme-details-row strong,
+.website.dark-mode .cart-product-details h3 {
+    color: #ffffff;
+}
+
+.dark-mode .main-content h1,
+.dark-mode .main-content h2,
+.dark-mode .main-content h3,
+.dark-mode .section-heading,
+.dark-mode .product-name {
+    color: #ffffff;
+}
+
+/* Dark Mode Banners */
+
+.dark-mode .hero-section,
+.dark-mode .about-banner,
+.dark-mode .shop-banner,
+.dark-mode .theme-banner {
+    background: #0d0d0d;
+    border: 1px solid #262626;
+}
+
+.website.dark-mode .hero-content h1,
+.website.dark-mode .about-banner h1,
+.website.dark-mode .shop-banner h1,
+.website.dark-mode .theme-banner h1 {
+    color: #ffffff;
+}
+
+/* Dark Mode Cards */
+
+.dark-mode .product-card,
+.dark-mode .category-card,
+.dark-mode .about-introduction,
+.dark-mode .objective-card,
+.dark-mode .shop-filters,
+.dark-mode .no-products,
+.dark-mode .empty-cart,
+.dark-mode .cart-products,
+.dark-mode .cart-summary,
+.dark-mode .theme-panel {
+    background-color: #0d0d0d !important;
+    border-color: #262626 !important;
+    color: #ffffff !important;
+}
+
+.dark-mode .product-card:hover,
+.dark-mode .category-card:hover {
+    background-color: #171717;
+    border-color: #047857;
+}
+
+/* Green Accents */
+
+.dark-mode .category-card,
+.dark-mode .product-category,
+.dark-mode .main-content .product-price,
+.dark-mode .cart-item-price,
+.dark-mode .summary-total,
+.dark-mode .theme-total {
+    color: #34d399;
+}
+
+/* Dark Mode Form Labels */
+
+.dark-mode .theme-panel label {
+    color: #ffffff !important;
+}
+
+/* Dark Mode Borders */
+
+.dark-mode .cart-item,
+.dark-mode .summary-total,
+.dark-mode .theme-details-row,
+.dark-mode .theme-total {
+    border-color: #262626 !important;
+}
+
+/* Secondary Panels */
+
+.dark-mode .mission-section,
+.dark-mode .theme-subpanel,
+.dark-mode .theme-info {
+    background-color: #101010 !important;
+    border: 1px solid #262626 !important;
+    color: #ffffff !important;
+}
+
+.dark-mode .theme-subpanel h3,
+.dark-mode .theme-subpanel p,
+.dark-mode .theme-info h2,
+.dark-mode .theme-info h3,
+.dark-mode .theme-info p {
+    color: #ffffff !important;
+}
+
+/* Dark Mode Inputs */
+
+.website.dark-mode input,
+.website.dark-mode select,
+.website.dark-mode textarea {
+    background-color: #171717 !important;
+    color: #ffffff !important;
+    border-color: #404040 !important;
+    outline-color: #34d399;
+}
+
+.website.dark-mode input::placeholder,
+.website.dark-mode textarea::placeholder {
+    color: #ffffff;
+    opacity: 1;
+}
+
+/* Dark Mode Cart Controls */
+
+.dark-mode .quantity-button,
+.dark-mode .reset-button,
+.dark-mode .theme-status {
+    background-color: #171717;
+    color: #ffffff;
+    border: 1px solid #404040;
+}
+
+.dark-mode .quantity-button:hover,
+.dark-mode .reset-button:hover {
+    background-color: #262626;
+}
+
+/* Green Action Buttons */
+
+.dark-mode .primary-button,
+.dark-mode .add-to-cart-button {
+    background-color: #047857;
+    color: #ffffff;
+}
+
+.dark-mode .primary-button:hover,
+.dark-mode .add-to-cart-button:hover {
+    background-color: #065f46;
+}
+
+/* Checkout Button */
+
+.dark-mode button[type="submit"] {
+    color: #ffffff;
+}
+
+/* Remove and Clear Cart Buttons */
+
+.dark-mode .remove-button,
+.dark-mode .clear-cart-button {
+    background-color: #200808;
+    color: #f87171;
+    border: 1px solid #450a0a;
+}
+
+.dark-mode .remove-button:hover,
+.dark-mode .clear-cart-button:hover {
+    background-color: #450a0a;
+}
+
+/* Dark Mode API Messages */
+
+.website.dark-mode .main-content .api-error,
+.website.dark-mode .main-content .api-error p {
+    background-color: #200808;
+    color: #fca5a5;
+}
+
+.website.dark-mode .main-content .api-success,
+.website.dark-mode .main-content .api-success p {
+    background-color: #052e16;
+    color: #86efac;
+}
+
+.website.dark-mode .main-content .api-notice {
+    background-color: #101010;
+    color: #ffffff;
+}
+
+/* Dark Mode Admin Table */
+
+.dark-mode table {
+    background-color: #0d0d0d;
+    color: #ffffff;
+}
+
+.dark-mode table th {
+    background-color: #171717;
+    color: #ffffff;
+}
+
+.dark-mode table td {
+    color: #ffffff;
+    border-color: #262626;
+}
+
+.dark-mode table tr:hover {
+    background-color: #171717;
+}
+
+/* Preserve Original Product Images */
+
+.dark-mode .product-image,
+.dark-mode .cart-image,
+.dark-mode .hero-image,
+.dark-mode .about-image {
+    background-color: #ffffff;
+}

@@ -1,0 +1,15 @@
+/* API Messages */
+.api-notice, .api-error, .api-success {
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+.api-notice { background-color: #f3f4f6; color: #4b5563; }
+.api-error { background-color: #fee2e2; color: #991b1b; }
+.api-error p, .main-content p.api-error { color: #991b1b; }
+.api-success { background-color: #d1fae5; color: #064e3b; }
+.api-success p, .main-content p.api-success { color: #064e3b; }
+.api-success h3 { font-size: 20px; font-weight: bold; }
+.api-success .primary-button, .api-error .primary-button { margin-top: 10px; }
+button:disabled { opacity: 0.55; cursor: not-allowed; }
