@@ -1,0 +1,15 @@
+{
+  "name": "vortex-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.1",
+    "mongoose": "^8.9.0"
+  },
+  "description": "Backend API for Vortex, a full-stack online electronics store.",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
