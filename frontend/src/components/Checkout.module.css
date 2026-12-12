@@ -1,0 +1,117 @@
+/* Checkout Section */
+
+.checkout {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+.heading {
+    color: #064e3b;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+/* Checkout Form */
+
+.checkoutForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 2%;
+    margin-top: 25px;
+}
+
+.formGroup {
+    width: 49%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formGroup label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #064e3b;
+}
+
+.formGroup input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: #f9fafb;
+    outline-color: #047857;
+    font-size: 15px;
+}
+
+
+/* Payment Method */
+
+.paymentMethod {
+    width: 100%;
+    background-color: #d1fae5;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.paymentMethod h3 {
+    color: #064e3b;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+
+/* Order Total */
+
+.orderTotal {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    border-top: 1px solid #e5e7eb;
+    font-size: 22px;
+    font-weight: bold;
+    color: #064e3b;
+}
+
+
+/* Checkout Button */
+
+.checkoutButton {
+    width: 100%;
+    background-color: #047857;
+    color: white;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.checkoutButton:hover {
+    background-color: #064e3b;
+}
+
+
+/* Responsive Checkout */
+
+@media (max-width: 600px) {
+
+    .checkout {
+        padding: 20px;
+    }
+
+    .formGroup {
+        width: 100%;
+    }
+
+    .orderTotal {
+        font-size: 18px;
+    }
+
+}

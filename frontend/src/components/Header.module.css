@@ -1,0 +1,107 @@
+/* Header Layout */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #064e3b;
+    color: white;
+    padding: 25px 40px;
+    gap: 20px;
+}
+
+
+/* Logo */
+
+.logoContainer {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    background-color: #047857;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+
+/* Brand */
+
+.brand {
+    flex: 2;
+    text-align: center;
+}
+
+.brand h1 {
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 6px;
+}
+
+.brand p {
+    color: white;
+    font-size: 14px;
+}
+
+
+/* Cart */
+
+.headerActions {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.cartLink {
+    background-color: #047857;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.cartLink:hover {
+    background-color: #059669;
+}
+
+
+/* Responsive Header */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 20px 15px;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+        font-size: 24px;
+    }
+
+    .brand h1 {
+        font-size: 24px;
+        letter-spacing: 3px;
+    }
+
+    .brand p {
+        font-size: 10px;
+    }
+
+    .cartLink {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+}
